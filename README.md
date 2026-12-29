@@ -1,32 +1,31 @@
-# John Khister Sanquillos (`@Khister1`)
+# Khister Sanquillos
 
-Systems & Full-Stack Automation Engineer based in the Philippines.  
-I build low-overhead desktop tools in **Rust + Tauri v2**, full-stack web apps in **TypeScript / Next.js**, and automated data/media pipelines (**FFmpeg, Whisper, n8n, MCP**).
+I am based in Dasmarinas, Cavite, Philippines, and I build software that replaces manual work.
 
----
+## What I am building
 
-### Core Stack
-* **Systems & Desktop:** Rust (`tokio`, `axum`, `serde`, Tauri v2), C++, Linux (Fedora / KDE)
-* **Web & Backend:** TypeScript, React, Next.js, Node.js, Python (FastAPI), PostgreSQL (Neon)
-* **Automation & Media:** FFmpeg, `faster-whisper`, `yt-dlp`, n8n webhooks, Model Context Protocol (MCP) stdio/HTTP servers, headless browser extraction
+- **OpenDrogue** lets an AI assistant use a computer. It reads the screen, moves the mouse, and types.
+  You ask in plain words.
+  In my own test it typed 201 words a minute at 100% accuracy on keybr.
+  Built in Rust on [Freefall](https://github.com/walidboulanouar/freefall) (MIT license).
+  Still in development, so the code is not public yet.
 
----
+- **MEGATEMP** connects Facebook, the website, Telegram, and payments for an aircon service business.
+  Each request becomes one booking the whole team can follow until it is paid.
+  Built with Next.js, TypeScript, and Postgres. In use, private code.
 
-### Featured Projects
+- **Zukitor** is a video editor for the computer where bots do the editing work.
+  You give it a video whose style you like plus your own clips.
+  Built with TypeScript, Three.js, Node.js, and FFmpeg. Private code.
 
-#### 1. `whop-clipper-rs` *(Rust · Tauri v2 · Axum · FFmpeg · MCP)*
-* Native low-RAM desktop studio (zero Electron) for managing 9:16 vertical short-form clipping workflows.
-* **Backend:** `axum` HTTP/n8n webhook server, `ffmpeg`/`ffprobe` cut/join/1080×1920 `-14 LUFS` export, `faster-whisper` offline SRT transcription, `.srt` hook candidate scoring, per-account rate limiting, and a native Rust **MCP stdio JSON-RPC 2.0** server.
+- **OmniStream** lists free and legal streaming services and shows which ones answer right now.
+  Live at [stream.khistersanquillos.dev](https://stream.khistersanquillos.dev).
+  Built with Rust, Nginx, and Cloudflare.
 
-#### 2. `hw-pulse` *(GitHub Actions · Automation)*
-* Lightweight scheduled heartbeat and runner workflow.
+- **whop-clipper-rs** is a desktop app that cuts long videos into vertical clips.
+  Public repo at [github.com/Khister1/whop-clipper-rs](https://github.com/Khister1/whop-clipper-rs) (MIT license).
+  Built with Rust, Tauri, and FFmpeg.
 
-#### 3. Private Production Systems *(Architecture Overview)*
-* **Full-Stack Marketplace Platform (Private):** Next.js, TypeScript, PostgreSQL, authentication/session management, payment/escrow state machines, and automated integration tests.
-* **Headless Profile & Extraction MCP (Private):** Rust-based isolated browser profile manager and structure-first DOM extraction tooling.
+**Tools:** Rust, TypeScript, React, Next.js, Node.js, PostgreSQL, SQLite, Tailwind, FFmpeg, Linux.
 
----
-
-### Open to Work
-* **Superteam Earn:** `@zukhi`
-* **Focus:** Rust CLI/desktop tools, Apify scrapers/actors, n8n workflow integrations, Next.js/TypeScript full-stack builds, and media automation pipelines.
+**Contact:** [hello@khistersanquillos.dev](mailto:hello@khistersanquillos.dev) | [khistersanquillos.dev](https://khistersanquillos.dev)
