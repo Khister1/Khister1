@@ -45,9 +45,21 @@ Matching a reference video pace takes hours of manual cutting. Zukitor measures 
 
 Built with TypeScript, Three.js, Node.js, esbuild, and ffmpeg.
 
+### ParaPH
+
+*An offline-first public transport and walking navigation app for the Philippines. In active development.*
+
+Commuters often lose mobile signal while checking routes, stops, and fares. ParaPH runs search, routing, and navigation offline on Android and iPhone with one shared Rust core. Detailed street routes currently cover a pilot area around Metro Manila.
+
+- The app removes the network permission and reads local SQLite and PMTiles files on the device.
+- Its routing graph uses 910,496 road nodes and 1,008,677 road segments across the pilot area.
+- Fares and transit records keep honest provisional labels until a human reviewer verifies each source.
+
+Built with Rust, Kotlin, Jetpack Compose, Swift, SwiftUI, MapLibre, UniFFI, SQLite, and PMTiles.
+
 ### OmniStream
 
-*A directory of free and legal streaming services. Live at [stream.khistersanquillos.dev](https://stream.khistersanquillos.dev).*
+*A directory of free and legal streaming services. A new version is in active development.*
 
 Streaming links break or slow down without notice. OmniStream checks each service automatically so visitors see what answers before clicking.
 
@@ -77,8 +89,9 @@ Built with Next.js, React, TypeScript, Tailwind CSS, Three.js, and Motion.
 
 | Group | Tools |
 | --- | --- |
-| Languages | Rust, TypeScript, JavaScript, Python, SQL |
+| Languages | Rust, TypeScript, JavaScript, Python, SQL, Kotlin, Swift |
 | Web | Next.js, React, Tailwind CSS, Axum, Node.js |
+| Mobile | Jetpack Compose, SwiftUI, MapLibre |
 | Desktop and systems | Tokio, X11, Three.js, esbuild, Linux |
 | Data | PostgreSQL, Drizzle ORM, SQLx, SQLite |
 | Media | ffmpeg, ffprobe, Whisper, Kokoro |
