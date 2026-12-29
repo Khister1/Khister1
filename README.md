@@ -4,7 +4,7 @@ I build software that replaces repetitive manual work.
 
 I am based in the Philippines. I focus on work that people copy by hand between chats, spreadsheets, and apps. My projects cover the full path from screen to database to server.
 
-Most of my code is private because it runs business workflows or active products. This profile explains what I build and how I work.
+My work includes booking systems, desktop tools, video editing, and mobile navigation. Below is what I am building and how I work.
 
 ## What I am building
 
